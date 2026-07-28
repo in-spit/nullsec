@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <title>Ø</title>
+    <link rel="icon" href="img/icon.ico" type="image/x-icon">
+</head>
+<body>
+    <canvas id="matrix"></canvas>
+    <script src="js/matrix.js"></script>
+
+    <main class="hero">
+        <h1 class="title">OPSEC</h1>
+        <p class="hero-copy">Your OPSEC defines who you are, or not.</p>
+    </main>
+
+    <section class="opsec-tiles" aria-label="OPSEC tools">
+        <button class="opsec-tile" data-title="TOR Browser" data-content="> Tor Browser routes your traffic through the Tor network to reduce traceability.\n> It helps mask your destination from local observers and can be useful for privacy-conscious browsing.\n> Pair it with careful habits, because it does not make you anonymous by itself.">TOR Browser</button>
+        <button class="opsec-tile" data-title="VPN" data-content="> A VPN encrypts your connection to a remote server to hide your traffic from your ISP and local network.\n> It can improve privacy and security on public Wi-Fi, but it does not replace good OPSEC.\n> Choose a provider you trust, because a VPN only protects the path to its server.">VPN</button>
+        <button class="opsec-tile" data-title="Proxy Chaining" data-content="> Proxy chaining routes traffic through multiple intermediary servers to add layers of obfuscation.\n> It can be useful for reducing single-point exposure, but it also increases complexity and latency.\n> Misconfiguration can expose more than it protects, so test carefully and keep your setup deliberate.">Proxy Chaining</button>
+    </section>
+
+    <div class="info-overlay" id="infoOverlay" hidden>
+        <div class="info-window">
+            <div class="info-header">
+                <span id="infoTitle">Info</span>
+                <button class="info-close" id="infoClose" aria-label="Close">&times;</button>
+            </div>
+            <div class="info-content" id="infoContent"></div>
+        </div>
+    </div>
+
+    <script src="js/opsec.js"></script>
+</body>
